@@ -108,7 +108,7 @@ public class Lab1App {
         System.out.println("3. 根据桥接词生成新文本");
         System.out.println("4. 计算两个单词最短路径");
         System.out.println("5. 计算指定单词 PageRank");
-        System.out.println("6. 展示 Top10 PageRank");
+        System.out.println("6. 展示 Top10 P R");
         System.out.println("7. 随机游走");
         System.out.println("0. 退出");
         System.out.print("请选择: ");
